@@ -1,7 +1,7 @@
 # 💼 Portfolio - Paraji Holkar
 
 ## 🌟 Description
-Explore my portfolio to see a collection of Android apps I've developed and learn more about my skills and expertise. This portfolio showcases my projects, technical skills.
+Personal portfolio showcasing my work in AI agents, retrieval-augmented generation, workflow automation, and Flutter and Android development, with project demos and a downloadable resume.
 
 ## 🌐 Portfolio Link
 Visit my portfolio: [Paraji Holkar's Portfolio](https://parajiholkar.vercel.app/)
