@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paraji Holkar — Mobile App Developer</title>
+<title>Paraji Holkar — AI &amp; Software Engineer</title>
+<meta name="description" content="Paraji Holkar builds LLM applications, retrieval systems, and AI agent tools, with production experience in Flutter and Android.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,11 +20,12 @@
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#project-demo">Demos</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-cta">
       <a href="#contact" class="btn ghost" style="padding:10px 16px;">Get in touch</a>
-      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <span class="bars"><span></span><span></span><span></span></span>
       </button>
     </div>
@@ -33,130 +35,141 @@
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
+    <a href="#project-demo">Demos</a>
     <a href="#contact" class="mm-cta">Get in touch →</a>
   </nav>
 </header>
 
 <main id="home">
 
-  <!-- HOME  -->
-  <div class="home-row">
+  <section class="home-row" aria-labelledby="hero-title">
     <div class="home-left">
       <div class="eyebrow">~/dev/home</div>
-      <h1 class="headline">Paraji Holkar
-        <span class="role">Mobile App Developer — Android-focused, Flutter &amp; Cross-Platform</span>
+      <h1 class="headline" id="hero-title">Paraji Holkar
+        <span class="role">AI &amp; Software Engineer</span>
       </h1>
-      <p class="pitch">I build production mobile apps end-to-end native Android integrations, Flutter
-        cross-platform delivery, Firebase backends, and the performance details that make an app feel fast.</p>
+      <p class="pitch">I build LLM applications, document retrieval systems, and tools for AI agents.
+        I've also shipped production apps with Flutter and native Android.</p>
       <div class="actions">
         <a href="#projects" class="btn">View projects →</a>
-        <a href="Resume\Paraji_Holkar_Resume.pdf" class="btn ghost" download>Download résumé</a>
+        <a href="Resume/Paraji_Holkar_Software_Engineer.pdf" class="btn ghost" download>Download résumé</a>
       </div>
     </div>
-
-    <div class="home-right reveal">
-      <div class="code-window">
-        <div class="code-titlebar">
-          <div class="code-dots"><span></span><span></span><span></span></div>
-          <div class="code-tabs">
-            <span>build.gradle.kts</span>
-            <span class="tab-active">MainActivity.kt</span>
-            <span>main.dart</span>
-          </div>
-        </div>
-        <div class="code-body">
-          <div class="code-line"><span class="ln">1</span><span class="code"><span class="tok-kw">class</span> <span class="tok-type">MainActivity</span> : <span class="tok-type">AppCompatActivity</span>() {</span></div>
-          <div class="code-line"><span class="ln">2</span><span class="code"></span></div>
-          <div class="code-line"><span class="ln">3</span><span class="code">&nbsp;&nbsp;<span class="tok-kw">override fun</span> onCreate(state: <span class="tok-type">Bundle</span>?) {</span></div>
-          <div class="code-line"><span class="ln">4</span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="tok-kw">super</span>.onCreate(state)</span></div>
-          <div class="code-line"><span class="ln">5</span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;setContentView(<span class="tok-type">R</span>.layout.activity_main)</span></div>
-          <div class="code-line"><span class="ln">6</span><span class="code"></span></div>
-          <div class="code-line"><span class="ln">7</span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;<span class="tok-cmt">// bind camera + firebase</span></span></div>
-          <div class="code-line"><span class="ln">8</span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;viewModel.observe(<span class="tok-kw">this</span>) { state -&gt;</span></div>
-          <div class="code-line"><span class="ln">9</span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;render(state)<span class="cursor"></span></span></div>
-          <div class="code-line"><span class="ln">10</span><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;}</span></div>
-          <div class="code-line"><span class="ln">11</span><span class="code">&nbsp;&nbsp;}</span></div>
-          <div class="code-line"><span class="ln">12</span><span class="code">}</span></div>
-        </div>
-
-        <div class="terminal-window">
-          <div class="term-titlebar"><span></span><span></span><span></span></div>
-          <div class="term-body">
-            <div class="term-line"><span class="prompt">$</span> ./gradlew assembleRelease</div>
-            <div class="term-line ok">✓ BUILD SUCCESSFUL in 42s</div>
-            <div class="term-line"><span class="prompt">$</span> flutter build apk --release</div>
-            <div class="term-line ok">✓ Built app-release.apk</div>
-            <div class="term-line"><span class="prompt">$</span> adb install app-release.apk<span class="cursor" style="background:var(--bg);"></span></div>
-          </div>
-        </div>
-      </div>
+    <div class="home-right">
+      <img src="image/ai-mascot.webp" width="900" height="900" alt="A small AI robot typing on a laptop." fetchpriority="high">
     </div>
+  </section>
+
+  <div class="home-stats">
+    <div class="stat"><div class="num">1+</div><div class="label">Year of Experience</div></div>
+    <div class="stat"><div class="num">4</div><div class="label">apps shipped to Google Play at Dhruv Global</div></div>
+    <div class="stat"><div class="num">1st</div><div class="label">prize among 60+ teams at SRUJAN</div></div>
   </div>
 
-  <!-- ===== HOME — STAT STRIP (horizontal) ===== -->
-  <div class="home-stats reveal">
-    <div class="stat"><div class="num">1.5+</div><div class="label">years, production mobile dev</div></div>
-    <div class="stat"><div class="num">6+</div><div class="label">apps shipped to production</div></div>
-    <div class="stat"><div class="num">1st</div><div class="label">prize, 60+ team competition</div></div>
-  </div>
-
-  <!-- ===== ABOUT / SKILLS ===== -->
   <section class="block" id="about">
     <div class="wrap">
-      <div class="block-head reveal">
-        <div>
-          <div class="eyebrow">~/dev/about</div>
-          <h2>Stack &amp; approach</h2>
-        </div>
-        <div class="count">05 categories</div>
-      </div>
-
+      <div class="block-head"><h2>About</h2></div>
       <div class="about-grid">
-        <div class="about-text reveal">
-          <p>I'm a mobile developer who works natively on Android and cross-platform with Flutter, and
-            enjoys owning a feature end-to-end architecture, Firebase schema, native platform channels,
-            and the release checklist that comes after.</p>
-          <p>Most recently I designed an on-device expiry-date detection flow that cut manual verification
-            by 45%, and added multi-language support that reached 1,000+ non-English-speaking users.</p>
-          <p>I like working close to the native Android layer when a cross-platform framework alone isn't
-            enough, and I default to clean, testable architecture even when nobody's asking for it yet.</p>
+        <div class="about-text">
+          <p>I build AI systems that answer questions from documents and help developers diagnose failures across
+            services. I use tracing to see what an agent retrieved, which tools it called, and where it ran into trouble.</p>
+          <p>My automation work reduces manual quiz preparation and makes product expiry dates easier to verify.
+            I also evaluate retrieval and answer quality so users get responses that reflect the source material.</p>
+          <p>I build production apps with Flutter and native Android integrations, taking features from architecture
+            through release on Google Play. I handle Firebase integration and AdMob monetization along the way.</p>
         </div>
+        <img class="about-portrait" src="image/paraji-studio-portrait.webp" width="640" height="640"
+          alt="Studio-style portrait of Paraji Holkar in a charcoal blazer" loading="lazy">
+      </div>
+    </div>
+  </section>
 
-        <div class="skill-groups reveal">
-          <div class="skill-group">
-            <div class="g-label">// languages</div>
-            <div class="chip-row">
-              <span class="chip">Java</span><span class="chip">Dart</span><span class="chip">C++</span>
-              <span class="chip">SQL</span><span class="chip">JavaScript</span>
-            </div>
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="block-head"><h2>Technical Skills</h2></div>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3 class="g-label">AI agents &amp; retrieval</h3>
+          <div class="chip-row">
+            <span class="chip">LLMs</span>
+            <span class="chip">Gemini</span>
+            <span class="chip">AI agents</span>
+            <span class="chip">RAG</span>
+            <span class="chip">Agentic RAG</span>
+            <span class="chip">Document ingestion &amp; indexing</span>
+            <span class="chip">Chunking</span>
+            <span class="chip">Embeddings</span>
+            <span class="chip">Vector search</span>
+            <span class="chip">Hybrid retrieval</span>
+            <span class="chip">BM25</span>
+            <span class="chip">Reciprocal Rank Fusion (RRF)</span>
+            <span class="chip">Reranking</span>
+            <span class="chip">Tool calling</span>
+            <span class="chip">Agent orchestration</span>
+            <span class="chip">LangChain</span>
+            <span class="chip">LangGraph</span>
+            <span class="chip">MCP</span>
           </div>
-          <div class="skill-group">
-            <div class="g-label">// platforms &amp; frameworks</div>
-            <div class="chip-row">
-              <span class="chip">Android SDK</span><span class="chip">Flutter</span><span class="chip">React.js</span>
-            </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="g-label">AI evaluation &amp; reliability</h3>
+          <div class="chip-row">
+            <span class="chip">Retrieval evaluation</span>
+            <span class="chip">Agent evaluation</span>
+            <span class="chip">Faithfulness</span>
+            <span class="chip">Hallucination mitigation</span>
+            <span class="chip">LLM-as-a-judge</span>
+            <span class="chip">Guardrails</span>
+            <span class="chip">Observability</span>
+            <span class="chip">Tracing</span>
+            <span class="chip">LangSmith</span>
           </div>
-          <div class="skill-group">
-            <div class="g-label">// cloud &amp; data</div>
-            <div class="chip-row">
-              <span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">FCM</span>
-              <span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">Hive</span>
-            </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="g-label">Programming &amp; software development</h3>
+          <div class="chip-row">
+            <span class="chip">Python</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Java</span>
+            <span class="chip">C++</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Dart</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">React.js</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">Data structures &amp; algorithms</span>
+            <span class="chip">Object-oriented programming</span>
+            <span class="chip">Git &amp; GitHub</span>
           </div>
-          <div class="skill-group">
-            <div class="g-label">// concepts</div>
-            <div class="chip-row">
-              <span class="chip">Native Android Integration</span><span class="chip">REST APIs</span>
-              <span class="chip">Clean Architecture</span><span class="chip">GetX</span><span class="chip">Provider</span>
-              <span class="chip">WebRTC</span><span class="chip">Payments</span><span class="chip">DSA</span><span class="chip">OOP</span>
-            </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="g-label">Cloud &amp; databases</h3>
+          <div class="chip-row">
+            <span class="chip">Docker</span>
+            <span class="chip">Qdrant</span>
+            <span class="chip">Neo4j</span>
+            <span class="chip">Supabase</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Firebase</span>
+            <span class="chip">Firestore</span>
+            <span class="chip">FCM</span>
+            <span class="chip">SQLite</span>
+            <span class="chip">Hive</span>
           </div>
-          <div class="skill-group">
-            <div class="g-label">// tools</div>
-            <div class="chip-row">
-              <span class="chip">Git</span><span class="chip">Android Studio</span><span class="chip">VS Code</span>
-              <span class="chip">Postman</span>
-            </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="g-label">Mobile development</h3>
+          <div class="chip-row">
+            <span class="chip">Flutter</span>
+            <span class="chip">Android SDK</span>
+            <span class="chip">Native Android integration</span>
+            <span class="chip">GetX</span>
+            <span class="chip">Provider</span>
+            <span class="chip">MVC</span>
+            <span class="chip">Clean Architecture</span>
+            <span class="chip">WebRTC</span>
+            <span class="chip">Payment integration</span>
+            <span class="chip">Android Studio</span>
           </div>
         </div>
       </div>
@@ -166,25 +179,25 @@
   <!-- ===== EXPERIENCE ===== -->
   <section class="block" id="experience">
     <div class="wrap">
-      <div class="block-head reveal">
+      <div class="block-head">
         <div>
-          <div class="eyebrow">~/dev/experience</div>
           <h2>Experience</h2>
         </div>
-        <div class="count">02 roles</div>
       </div>
 
-      <div class="timeline reveal">
+      <div class="timeline">
         <div class="tl-item">
           <div class="tl-date">// 2025.12 — present</div>
-          <div class="tl-role">Flutter Developer</div>
+          <div class="tl-role">Mobile App Developer</div>
           <div class="tl-org">Dhruv Global IT Solutions Pvt Ltd · Pune</div>
           <ul class="tl-list">
-            <li>Expanded product accessibility for <b>1,000+ users</b> by adding multi-language support.</li>
-            <li>Designed an end-to-end expiry-date detection algorithm, improving extraction accuracy by <b>45%</b>.</li>
-            <li>Built the camera module using <b>native Android code</b> via Flutter platform channels.</li>
-            <li>Shipped <b>3 production apps</b> to the Play Store owned architecture, Firebase (Auth, Firestore, FCM, Analytics), and AdMob end-to-end.</li>
-            <li>Built Firebase Cloud Functions for scheduled jobs and push-notification workflows.</li>
+            <li>Built a LangGraph agent for cold outreach that researches leads, drafts personalized emails, and sends them after human approval.</li>
+            <li>Automated quiz uploads in Node.js by processing source content and generating questions, reducing manual effort by <b>80%</b>.</li>
+            <li>Improved product expiry-date extraction accuracy by <b>45%</b> with an AI-assisted extraction and validation workflow.</li>
+            <li>Improved RAG answer quality by <b>30%</b> by evaluating recall, precision, relevance, faithfulness, and correctness.</li>
+            <li>Used LLM-as-a-judge and human review to identify agent failures in reasoning, tool use, and task completion.</li>
+            <li>Integrated LangSmith tracing to inspect tool calls, execution paths, and failures across agent workflows.</li>
+            <li>Shipped <b>4 production apps</b> to Google Play, owning architecture, Firebase Auth, Firestore, Cloud Messaging, Analytics, and AdMob monetization.</li>
           </ul>
         </div>
 
@@ -194,93 +207,114 @@
           <div class="tl-org">TechR Business Solutions · Pune</div>
           <ul class="tl-list">
             <li>Delivered <b>3+ production-grade apps</b> with Firebase and Cloud Messaging across the full dev cycle.</li>
-            <li>Improved app performance by <b>30%</b> by refactoring state management to GetX and Provider.</li>
-            <li>Integrated the PhonePe payment gateway, including edge cases and secure transaction handling.</li>
-            <li>Introduced an MVC architecture the team kept using after I left.</li>
+            <li>Used GetX and Provider for state management and performance improvements.</li>
+            <li>Integrated Razorpay with secure transaction handling and failure recovery.</li>
+            <li>Used MVC to keep application code scalable, reusable, and testable.</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== PROJECTS ===== -->
   <section class="block" id="projects">
     <div class="wrap">
-      <div class="block-head reveal">
-        <div>
-          <div class="eyebrow">~/dev/projects</div>
-          <h2>Selected projects</h2>
-        </div>
-        <div class="count">04 builds</div>
-      </div>
-
-      <div class="proj-grid reveal">
-        <div class="proj-card">
-          <div class="proj-top">
-            <span class="proj-file">zhopper.dart</span>
+      <div class="block-head"><h2>Selected projects</h2></div>
+      <div class="proj-grid">
+        <article class="proj-card">
+          <span class="proj-category">AI tooling</span>
+          <h3>Multi-Container Log Correlator MCP Server</h3>
+          <p>Streams Docker logs and groups them by trace or request ID. Seven MCP tools let AI assistants search logs, reconstruct request timelines, and trace failures across services.</p>
+          <div class="proj-tags"><span>Node.js</span><span>Docker</span><span>MCP</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/parajiholkar/multi-container-log-correlator-mcp-server" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="#mcp-demo">Watch demo ↓</a>
           </div>
-          <h3>Zhopper</h3>
-          <p>Deal-aggregator app pulling offers from multiple e-commerce platforms into one place, with
-            third-party API and OAuth integration on a clean MVVM structure.</p>
-          <div class="proj-tags"><span>Flutter</span><span>REST API</span><span>GetX</span><span>MySQL</span><span>MVVM</span></div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-top">
-            <span class="proj-file">weather_forecast.dart</span>
+        </article>
+        <article class="proj-card">
+          <span class="proj-category">Document retrieval</span>
+          <h3>Magic RAG</h3>
+          <p>Answers questions from indexed documents. It combines semantic search with BM25, then uses Reciprocal Rank Fusion and reranking to choose the passages Gemini uses to answer.</p>
+          <div class="proj-tags"><span>Node.js</span><span>LangChain</span><span>Qdrant</span><span>Gemini</span><span>React</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/parajiholkar/magic_rag" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="#magic-rag-demo">Watch demo ↓</a>
           </div>
-          <h3>Weather Forecast App</h3>
-          <p>Consumes the OpenWeather REST API with location-based updates and a caching layer that cut
-            repeat API calls, built on MVC with GetX for state.</p>
-          <div class="proj-tags"><span>Flutter</span><span>REST API</span><span>GetX</span><span>MVC</span></div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-top">
-            <span class="proj-file">realtime_comm.dart</span>
-          </div>
+        </article>
+        <article class="proj-card">
+          <span class="proj-category">Mobile development</span>
           <h3>Real-Time Communication App</h3>
-          <p>Engineered with Flutter and WebRTC for peer-to-peer calling, with streaming optimizations
-            that reduced latency by 28%.</p>
+          <p>Built a Flutter app for peer-to-peer calls over WebRTC. Optimized media streaming to reduce call latency by 28%.</p>
           <div class="proj-tags"><span>Flutter</span><span>Provider</span><span>WebRTC</span></div>
-        </div>
-
-        <div class="proj-card">
-          <div class="proj-top">
-            <span class="proj-file">Agrimate.java</span>
-            <span class="proj-badge">award</span>
+          <div class="proj-links">
+            <a href="https://github.com/parajiholkar/VideoChat" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
+        </article>
+        <article class="proj-card">
+          <span class="proj-category">Mobile development</span>
           <h3>Agrimate</h3>
-          <p>Native Android app built to solve real-world problems for farmers, winner of the SRUJAN
-            competition among 60+ competing teams.</p>
-          <div class="proj-tags"><span>Android SDK</span><span>Java</span><span>REST API</span><span>Product MVP</span></div>
-        </div>
+          <p>Developed a native Android app in Java to address practical challenges faced by farmers. Agrimate earned first place at SRUJAN among more than 60 teams.</p>
+          <div class="proj-tags"><span>Android SDK</span><span>Java</span><span>REST API</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/parajiholkar/agrimate-android" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="project-demo">
+    <div class="wrap">
+      <div class="block-head"><h2>Project Demonstration</h2></div>
+      <div class="proj-grid demo-grid">
+        <article class="proj-card project-demo" id="mcp-demo">
+          <h3>Multi-Container Log Correlator MCP Server</h3>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/wla3xXIshCU"
+            title="Multi-Container Log Correlator MCP Server video demonstration"
+            width="760" height="428" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen></iframe>
+          <div class="proj-links">
+            <a href="https://youtu.be/wla3xXIshCU?si=98zviBrioeyUWkGA" target="_blank" rel="noopener">Open on YouTube ↗</a>
+          </div>
+        </article>
+        <article class="proj-card project-demo" id="magic-rag-demo">
+          <h3>Magic RAG</h3>
+          <!-- Replace the iframe URL and YouTube link with the Magic RAG demo, then update the iframe title. -->
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/T-D1OfcDW1M"
+            title="RAG explainer by IBM Technology"
+            width="760" height="428" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen"
+            allowfullscreen></iframe>
+          <div class="proj-links">
+            <a href="https://www.youtube.com/watch?v=T-D1OfcDW1M" target="_blank" rel="noopener">Open on YouTube ↗</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- ===== ACHIEVEMENTS ===== -->
-  <section class="block" style="padding-bottom:0; border-bottom:none;">
+  <section class="block" id="recognition" style="padding-bottom:0; border-bottom:none;">
     <div class="wrap">
-      <div class="block-head reveal">
+      <div class="block-head">
         <div>
-          <div class="eyebrow">~/dev/achievements</div>
           <h2>Recognition</h2>
         </div>
       </div>
     </div>
     <div class="wrap" style="padding:0;">
-      <div class="ach-row reveal">
+      <div class="ach-row">
         <div class="ach-item">
-          <div class="ach-num">01</div>
           <p><b>1st Prize</b> among 60+ teams in a project competition, for an Android app solving real-world problems for farmers.</p>
         </div>
         <div class="ach-item">
-          <div class="ach-num">02</div>
           <p>Delivered an <b>Android App Development Workshop</b> to 100+ college students.</p>
         </div>
         <div class="ach-item">
-          <div class="ach-num">03</div>
           <p><b>Core Android Team Member</b>, Google Developer Student Clubs (GDSC), PES MCOE.</p>
         </div>
       </div>
@@ -291,12 +325,10 @@
 
 <footer id="contact">
   <div class="wrap">
-    <div class="foot-head reveal">
+    <div class="foot-head">
       <div>
-        <div class="eyebrow" style="color:#8b8983;">~/dev/contact</div>
-        <h2>Let's build something that ships.</h2>
-        <p>Open to Mobile Developer roles happy to talk about architecture, a
-          specific bug, or just the next app to build.</p>
+        <h2>Get in touch</h2>
+        <p>Open to AI engineering and software development roles.</p>
       </div>
       <div class="foot-links">
         <a href="mailto:parajiholkar81@gmail.com" class="btn">Email me →</a>
@@ -329,7 +361,7 @@
 
     <div class="foot-bottom">
       <span>© 2026 Paraji Holkar</span>
-      <span>Android · Flutter · mobile engineering</span>
+      <span>AI engineering · Flutter · Android</span>
     </div>
   </div>
 </footer>
@@ -342,7 +374,8 @@
   function setMenu(open){
     mobileMenu.classList.toggle('open', open);
     hamburger.classList.toggle('is-open', open);
-    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamburger.setAttribute('aria-expanded', String(open));
+    hamburger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     mobileMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
     document.body.classList.toggle('menu-open', open);
   }
@@ -356,7 +389,10 @@
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') setMenu(false);
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+      setMenu(false);
+      hamburger.focus();
+    }
   });
 
   // close mobile menu if resized to desktop width
@@ -364,17 +400,6 @@
     if (window.innerWidth > 880) setMenu(false);
   });
 
-  // scroll reveal
-  const reveals = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('in');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  reveals.forEach(el => io.observe(el));
 </script>
 
 </body>
