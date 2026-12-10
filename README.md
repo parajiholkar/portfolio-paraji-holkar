@@ -8,4 +8,4 @@ Visit my portfolio: [Paraji Holkar's Portfolio](https://parajiholkar.vercel.app/
 
 ## 📸 Screenshot
 
-![Portfolio Screenshot](https://github.com/user-attachments/assets/d7c0c314-fa5d-4ffa-9778-b14935918c4d)
+![Portfolio Screenshot](https://github.com/user-attachments/assets/de0101b5-b555-46c1-adb0-f7f19628814d)
